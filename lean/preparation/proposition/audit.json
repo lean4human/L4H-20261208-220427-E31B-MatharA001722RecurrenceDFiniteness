@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty product is 1. At n=0 the sum has one term and gives a(0)=1.",
+      "clause": "signed-stirling-definition",
+      "conclusion": "Finset.range N uses exactly the factors X-i for i<N. Finset.range (n+1) includes n; the choose and exponent expressions agree with the source.",
+      "definitions": "Signed first-kind Stirling numbers are coefficients of the falling factorial over ℤ. The Crstici sum uses (-1)^(n+k), binomial(k+2,2), 5^k and s(n+2,k+2).",
+      "dependencies": "Mathlib polynomial coefficients, finite products, Nat.choose and integer casts.",
+      "hypotheses": "The falling product and inclusive sum define a at every natural n.",
+      "nonvacuity": "The definition gives a canonical sequence without assuming another formula or the conjecture.",
+      "quantifiers": "All N,K,n and k range over natural numbers. The finite sum ranges over 0≤k≤n.",
+      "scope_and_credit": "Borislav Crstici, A001722 FORMULA, 26 January 2004. The signed convention agrees with the official export and first terms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The boundary n=3 is included. The source omits an onset; n≥3 is its full valid nonnegative-backshift domain, also confirmed by Foltz.",
+      "clause": "three-lag-recurrence",
+      "conclusion": "The coefficients 1, 3(-n-5), 3n²+27n+61 and -(n+4)³ are exactly Mathar’s FORMULA conjecture.",
+      "definitions": "All coefficients use n cast to ℤ; the four sequence terms use natural subtraction.",
+      "dependencies": "MatharA001722Target.a and integer arithmetic.",
+      "hypotheses": "No further assumption on a beyond the Crstici definition.",
+      "nonvacuity": "At n=3 the first four values 1,18,251,3325 satisfy the recurrence. The theorem is universal.",
+      "quantifiers": "For every natural n≥3, precisely the natural-index domain of the three lagged terms.",
+      "scope_and_credit": "R. J. Mathar, July 20 2026, A001722 revisions 25 and 26. Foltz’s revision 27 proof is credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order zero and every coefficient, including the constant coefficient, are included. The nonzero coefficient condition excludes the zero operator.",
+      "clause": "ordinary-d-finiteness",
+      "conclusion": "The finite sum from j=0 through r of the products pⱼDʲG is zero in ℚ[[z]].",
+      "definitions": "G is PowerSeries.mk of a cast to ℚ, derivative iteration gives D^j and the polynomial coercion is the canonical inclusion.",
+      "dependencies": "Mathlib formal power series, polynomial coercion and formal derivative.",
+      "hypotheses": "The same a is used. No analytic convergence or additional initial-value premise.",
+      "nonvacuity": "Upstream result constructs r=4 with p(4)=-z^6; both conjuncts are independently compiled against the frozen target.",
+      "quantifiers": "There exist a finite order r and polynomial family p with some j≤r satisfying p j≠0.",
+      "scope_and_credit": "Mathar’s D-finite conjecture, revision 26. The source leaves the type of generating series implicit. The ordinary rational series is the adopted interpretation; the recurrence also implies its D-finiteness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "60638e8bf00240bfc6b0f861451e846b15b65b6432e4228ffe24987121ebad30",
+  "repository": "lean4human/L4H-20261208-220427-E31B-MatharA001722RecurrenceDFiniteness",
+  "reviewer_operation": "site-review-1i6dukVYfv2tozCvcXPfmX4ap8Cpltrd8xCh4-pHods",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Independent reading of the official OEIS revision history confirms the original signature and exact formula at revisions 25 and 26 and the later proof in revision 27. The independent official revision 47 export confirms the sequence offset, Crstici signed sum and Mathar’s conjecture. The ordinary rational series interpretation and n≥3 onset agree with the fixed dossier and Foltz’s proof. The frozen README and portal text match the publication request, including the bilingual mathematical content. The actual frozen Target.lean has SHA-256 09c39d7479cb9462f23c1e4e7bd41a1fdd43469f038060a3a7edec99ced5d67b. Both the frozen target and the fixed upstream source were independently compiled with matching Mathlib packages. The exact Solution.lean checks wishpool_solution : wishpool_target_prop and its only axioms are propext, Classical.choice, Quot.sound. Catalog and batch checks find no other target for this A001722 conjunction. The upstream dossier separately records an unresolved producer-checked source binding certificate; the independently checked literal frozen statement and Lean proof establish the mathematical correspondence for this review.",
+  "source_digest": "6f470ca9f94779810e26006747d66ae6057e9d46ec4aaf01fe05bdb129a693c6",
+  "target_id": "proposition"
+}
