@@ -9,5 +9,33 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-220427-E31B-MatharA001722RecurrenceDFiniteness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is the following joint conjecture true for the generalized Stirling numbers $[n+7,7]_5$ in OEIS A001722?\n\nFor every natural number $n\\ge 3$, the sequence $a(n)$ satisfies\n$$\na(n)+3(-n-5)a(n-1)+(3n^2+27n+61)a(n-2)-(n+4)^3a(n-3)=0.\n$$\nThe recurrence coefficients are computed in $\\mathbb Z$. The sequence indices use natural subtraction.\n\nThe ordinary series $G$ is D-finite over $\\mathbb Q$. In other words, there exist $r\\in\\mathbb N$ and polynomials $p_0,\\ldots,p_r\\in\\mathbb Q[z]$, with at least one $p_j\\ne 0$, such that\n$$\n\\sum_{j=0}^r p_j(z)D^jG(z)=0\n\\qquad\\text{in }\\mathbb Q[[z]].\n$$\nThe polynomials act via the canonical inclusion $\\mathbb Q[z]\\hookrightarrow\\mathbb Q[[z]]$.",
+          "title": "Mathar’s recurrence and D-finiteness conjecture for OEIS A001722",
+          "value": "The recurrence determines every term from the first three values. The differential equation expresses the resulting ordinary generating series as the solution of a nonzero polynomial-coefficient operator over the rationals."
+        },
+        "zh": {
+          "statement": "OEIS A001722 的广义斯特林数 $[n+7,7]_5$ 是否满足以下联合猜想？\n\n对每个自然数 $n\\ge 3$，数列 $a(n)$ 满足\n$$\na(n)+3(-n-5)a(n-1)+(3n^2+27n+61)a(n-2)-(n+4)^3a(n-3)=0.\n$$\n递推系数在 $\\mathbb Z$ 中计算，数列下标使用自然数减法。\n\n普通形式幂级数 $G$ 在 $\\mathbb Q$ 上是 D 有限的。也就是说，存在 $r\\in\\mathbb N$ 和多项式 $p_0,\\ldots,p_r\\in\\mathbb Q[z]$，其中至少一个 $p_j\\ne 0$，使得\n$$\n\\sum_{j=0}^r p_j(z)D^jG(z)=0\n\\qquad\\text{在 }\\mathbb Q[[z]]\\text{ 中成立}.\n$$\n多项式通过典范嵌入 $\\mathbb Q[z]\\hookrightarrow\\mathbb Q[[z]]$ 作用于 $G$ 的各阶形式导数。",
+          "title": "Mathar 关于 OEIS A001722 的递推与 D 有限性猜想",
+          "value": "该递推由前三项确定整个数列。微分方程表明同一数列的普通生成级数被一个非零的有理多项式系数微分算子湮灭。"
+        }
+      },
+      "source": {
+        "authors": [
+          "R. J. Mathar"
+        ],
+        "locator": "OEIS A001722, FORMULA, R. J. Mathar’s 20 July 2026 conjecture in revision 26. Revision 25 introduces the line. The signed sum is the FORMULA line by Borislav Crstici dated 26 January 2004.",
+        "path": "README.md",
+        "prior_credit": "Borislav Crstici supplied the signed Stirling sum. Scott M. Foltz proved the recurrence from that sum in the 18 November 2026 revision 27 of the OEIS history, using a method he credits to Petros Hadjicostas in A001711 and A001712. D-finiteness of the ordinary series follows from the polynomial recurrence. The fixed TrureTuring theorem proves both clauses and gives an explicit fourth-order homogeneous differential operator.",
+        "revision": "1065dad0bdd9b20e90bd4e6dbffe88aac56332a6",
+        "sha256": "6f470ca9f94779810e26006747d66ae6057e9d46ec4aaf01fe05bdb129a693c6"
+      },
+      "state": "preparing",
+      "target_digest": "09c39d7479cb9462f23c1e4e7bd41a1fdd43469f038060a3a7edec99ced5d67b"
+    }
+  }
 }
